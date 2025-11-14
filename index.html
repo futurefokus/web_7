@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>jQuery Hands-on Exercises</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    
+  </head>
+  <body>
+    <main>
+      <h1>jQuery</h1>
+
+      <section id="setup">
+        <h2>Part 1 — Setup & Selectors</h2>
+        <p id="by-id">This paragraph has an ID.</p>
+        <p class="by-class">This paragraph has a class.</p>
+        <div class="controls">
+          <button id="change-text">Change .text()</button>
+          <button id="change-html">Change .html()</button>
+          <button id="change-css">Change CSS</button>
+        </div>
+      </section>
+
+      <section id="effects">
+        <h2>Part 2 — Effects</h2>
+
+        <div class="visibility">
+          <p id="vis-par">This paragraph will hide/show.</p>
+          <button id="hide-btn">Hide</button>
+          <button id="show-btn">Show</button>
+          <button id="toggle-btn">Toggle</button>
+        </div>
+
+        <div class="fade">
+          <img id="fade-img" src="black.jpg" alt="black" />
+          <div>
+            <button id="fade-out">Fade Out</button>
+            <button id="fade-in">Fade In</button>
+            <button id="fade-toggle">Fade Toggle</button>
+          </div>
+        </div>
+
+        <div class="slide">
+          <button id="slide-toggle">Toggle Panel</button>
+          <div id="panel" class="panel">This panel will slide up and down.</div>
+        </div>
+      </section>
+
+      <section id="dom">
+        <h2>Part 3 — DOM Manipulation</h2>
+        <div class="list-controls">
+          <ul id="item-list">
+            <li>Item 1</li>
+            <li>Item 2</li>
+          </ul>
+          <button id="add-item">Add Item</button>
+          <button id="remove-item">Remove Item</button>
+        </div>
+
+        <div class="attributes">
+          <img id="attr-img" src="black.jpg" alt="pic" />
+          <button id="change-src">Change Image Src</button>
+          <p>
+            <a id="dynamic-link" href="https://www.youtube.com" target="_blank">YouTube</a>
+          </p>
+          <button id="change-href">Change Link Href</button>
+        </div>
+
+        <div class="form-interaction">
+          <form id="user-form">
+            <label>Name: <input id="name" type="text" placeholder="Your name" /></label>
+            <label>Email: <input id="email" type="email" placeholder="you@example.com" /></label>
+          </form>
+          <div id="live-display">
+            <p>Name: <span id="live-name"></span></p>
+            <p>Email: <span id="live-email"></span></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="animations">
+        <h2>Part 4 — Animations</h2>
+        <div class="anim-area">
+          <div id="box" class="box"></div>
+          <div class="anim-controls">
+            <button id="basic-animate">Basic Animate</button>
+            <button id="seq-animate">Sequential Animate</button>
+            <button id="combined-animate">Combined Animate</button>
+            <button id="reset-box">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="mini">
+        <h2>Part 5 — Mini Project: Accordion Menu</h2>
+        <div class="accordion">
+          <div class="acc-item">
+            <h3 class="acc-header">Section 1</h3>
+            <div class="acc-content">Content for section 1. Lorem ipsum dolor sit amet.</div>
+          </div>
+          <div class="acc-item">
+            <h3 class="acc-header">Section 2</h3>
+            <div class="acc-content">Content for section 2. Consectetur adipiscing elit.</div>
+          </div>
+          <div class="acc-item">
+            <h3 class="acc-header">Section 3</h3>
+            <div class="acc-content">Content for section 3. Phasellus imperdiet.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
